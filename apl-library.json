@@ -3,7 +3,7 @@
  "package": "vanna",
  "version": "1.0.0",
  "title": "مكتبة vanna للغة APL",
- "description": "مكتبة vanna للغة APL. كلمات عربية للغة APL تلف حزمة vanna.",
+ "description": "توليد استعلامات SQL من اللغة الطبيعية بأسماء عربية: التدريب والذاكرة.",
  "entry": "vanna_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
